@@ -32,7 +32,7 @@ We applied two widely used metrics for tree comparison: the Robinson-Foulds dist
 https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/Scoring
 
 ## Others:
-* [Performance on challenge 2's training data](https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/Performance-on-Challenge-2-training-data)
+* [Performance on _c. elegans_ challenge's training data](https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/Performance-on-Challenge-2-training-data)
 * [Running time benchmark](https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/Running-time-benchmark)
 
 
