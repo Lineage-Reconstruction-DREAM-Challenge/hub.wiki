@@ -5,13 +5,13 @@ Infrastructure and analysis code for the [Allen Institute Cell Lineage Reconstru
 
 ## Challenge Questions
 
-### Sub-challenge 1
+### Sub-challenge 1 
 Reconstruct the lineage of each of 30 colonies in the best possible way using only the barcode information and data from 76 colonies given with their reconstructed trees as a training set.
 
-### Sub-challenge 2
+### Sub-challenge 2 (_C elegans_ challenge)
 Lineage reconstruction from inheritable and irreversible recording events for a 1000 cells in silico lineage and using for training 100 reconstructed lineages from surrogate trees of 100 cells.
 
-### Sub-challenge 3
+### Sub-challenge 3 (_M musculus_ challenge)
 Lineage reconstruction from inheritable and irreversible recording events for a 10,000 cells in silico lineage and using for training 100 reconstructed lineages from similar trees of around 1000 cells.
 
 ### Example Reconstructions for Sub-challenges
