@@ -12,7 +12,7 @@ Our method in subchallenge 1 was based on:
 which we describe in the following figure.
 
 Figure 1. Workflow of Guanlab’s method in Subchallenge 1.
-![](Figure1.png)
+![](https://github.com/GuanLab/Cell-Linage-Reconstruction/blob/master/Figure1.png)
 
 First of all,  we summarized the frequency of different edition states of the 10 barcodes based on the training set (right panel in Figure 1). The more frequent edition states should be assigned less importance, therefore we assign larger distances. The edition states of the barcode 1-10 is in the Barcode distance table (Figure 1).
 
