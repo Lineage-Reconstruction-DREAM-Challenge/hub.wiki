@@ -1,6 +1,6 @@
 Source: https://github.com/irepansalvador/Challenge_2
 
-**Repository for Scripts and simulations for the Dream Challenge**
+# Repository for Scripts and simulations for the Dream Challenge
 
 This repository contains the scripts used to generate the simulations for the SubChallenge 2 of the Allen Institute Cell Lineage Reconstruction Dream Challenge.
 
