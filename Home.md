@@ -5,7 +5,7 @@ The Allen Institute lineage reconstruction DREAM challenge aimed to provide a ne
 * In the second challenge participants had to reconstruct an _in silico_ tree of 1,000 cells, whose topology was derived from the _Caenorhabditis elegans_ developmental cell lineage tree by removing a few clades in order to mask its identity to the participants. The resulting topology was used to simulate mutations in a recording array using a general framework for simulation of CRISPR-based lineage recording. 
 * In the third challenge, participants had to infer the lineage of cells in a simulated tree of ~10,000 cells representing 11 different cell types after one year of _M. musculus_ development. Simulating such a large tree was possible by applying the Environment-dependent Stochastic tree Grammars (eSTGt), a programming and simulation environment for population dynamics adapted to simulate cell lineages . While the size of the actual simulated tree is estimated to be about 1012 or a trillion cells, the final sub-sampled lineage stored information for only 10,000 cells.  
 
-## Methods
+## Best performing methods
 
 * [AMbeRland](https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/AMbeRland)
 * [Cassiopeia](https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/Cassiopeia)
