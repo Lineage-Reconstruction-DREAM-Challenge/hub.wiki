@@ -33,6 +33,6 @@ https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/Scoring
 
 ## Others:
 * [Performance on _c. elegans_ challenge's training data](https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/Performance-on-Challenge-2-training-data)
-* [Running time benchmark](https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/Running-time-benchmark)
+* [Running time](https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/Running-time-benchmark)
 
 
