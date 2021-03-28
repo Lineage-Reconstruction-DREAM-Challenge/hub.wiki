@@ -1,6 +1,4 @@
-# Code for in silico dataset of _C. elegans_ challenge (Challenge 2)
-
-https://github.com/irepansalvador/Challenge_2
+Source: https://github.com/irepansalvador/Challenge_2
 
 **Repository for Scripts and simulations for the Dream Challenge**
 
