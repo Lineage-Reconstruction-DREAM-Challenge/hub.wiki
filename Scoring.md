@@ -1,6 +1,3 @@
-
-# Scoring
-
 Source: https://github.com/Sage-Bionetworks-Challenges/Allen-DREAM-Challenge
 
 ## Allen-DREAM-Challenge
