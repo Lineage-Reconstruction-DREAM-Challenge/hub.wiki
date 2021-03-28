@@ -17,7 +17,7 @@ As a predictors, we have chosen the following features based on pairwise compari
 The status  was set to 1 if two cells were sister cells and to 0 if observed two cells were not sister cells. We included only those pairs with status 0, that have not already been included with status 1.  We assumed only binary trees.
 
 Figure 1. AMbeRland approach for learning features from the DREAM Challenge training data.
-![](AMbeRland_Method.png)
+![](https://github.com/rretkute/ml_cell_lineage_reconstruction/blob/master/AMbeRland_Method.png)
 
 All calculations were performed in R using package gbm https://cran.r-project.org/web/packages/gbm/index.html.
 Following options were used to train Generalized Boosted Regression model:
@@ -31,7 +31,7 @@ Following options were used to train Generalized Boosted Regression model:
  The clustering starts at the lowest tree level, where all possible pairs of cells are ranked according to the predicted probability that they are sisters. At each consecutive level, pairwise comparison is performed between each lower level cluster by calculating the maximum probability between any elements of two clusters. Pairs of clusters are ordered again according to this probability and are assumed to have the same parent-node if it’s value is above the estimated threshold for this level. This process was repeated until one or two clusters were left.
 
 Figure 2. AMbeRland approach for clustetering cells based on predicted probabilities that cells are sister cells.
-![](AMbeRland_Clustering.png)
+![](https://github.com/rretkute/ml_cell_lineage_reconstruction/blob/master/AMbeRland_Clustering.png)
 
 During the tree construction, the ground truth was used to evaluate a set of decreasing thresholds corresponding to how any two individual clusters of cells were related at different levels of the lineage tree.
 
