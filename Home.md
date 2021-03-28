@@ -13,7 +13,7 @@ This is the wiki pages for the Allen institute lineage reconstruction DREAM chal
 
 ## Generating _in silico_ datasets:
 * [_C. elegans_ challenge](https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/C.-elegans-challenge)
-* [_M. musculus challenge](https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/M.-musculus-challenge)
+* [_M. musculus_ challenge](https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/M.-musculus-challenge)
 
 ## Data availability:
 https://github.com/Lineage-Reconstruction-DREAM-Challenge/hub/wiki/Data-availability (sign-in required)
