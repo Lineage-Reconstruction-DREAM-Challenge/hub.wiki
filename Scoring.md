@@ -1,6 +1,9 @@
+
 # Scoring
 
-# Allen-DREAM-Challenge
+Source: https://github.com/Sage-Bionetworks-Challenges/Allen-DREAM-Challenge
+
+## Allen-DREAM-Challenge
 Infrastructure and analysis code for the [Allen Institute Cell Lineage Reconstruction DREAM Challenge](https://www.synapse.org/AllenCellLineage) (2019).
 
 ## Challenge Questions
